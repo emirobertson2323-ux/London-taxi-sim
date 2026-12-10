@@ -1,0 +1,5 @@
+# Your private API key lives here - never commit it
+js/config.js
+node_modules/
+.DS_Store
+*.zip
